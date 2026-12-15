@@ -89,19 +89,6 @@ Built from scratch in plain JS canvas — no engine. Live on game portals.
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=keval1705&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&title_color=3ddc97&icon_color=3ddc97" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keval1705&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=3ddc97" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=keval1705&hide_border=true&theme=tokyonight&background=0d1117&ring=3ddc97&fire=3ddc97&currStreakLabel=3ddc97" alt="GitHub streak" />
-
-</div>
-
----
-
 <div align="center">
 
 **Open to collaborating on backend, security and local-AI projects.**
