@@ -4,9 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Multi-tenant+SaaS+backends+at+scale;Offline+AI+tooling+for+security+workflows;Browser+games+in+plain+JavaScript)](https://github.com/keval1705)
 
-<a href="#tech-stack"><img src="https://img.shields.io/badge/Backend-Node.js%20%C2%B7%20MongoDB%20%C2%B7%20Redis-161b22?style=for-the-badge&labelColor=302b63" /></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/Security-AppSec%20%C2%B7%20OWASP-161b22?style=for-the-badge&labelColor=302b63" /></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/AI-On--device%20LLMs-161b22?style=for-the-badge&labelColor=302b63" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/Backend%20Engineering-1b1840?style=for-the-badge&logo=nodedotjs&logoColor=A78BFA" /></a>&nbsp;&nbsp;<a href="#featured-projects"><img src="https://img.shields.io/badge/Application%20Security-1b1840?style=for-the-badge&logo=owasp&logoColor=A78BFA" /></a>&nbsp;&nbsp;<a href="#featured-projects"><img src="https://img.shields.io/badge/On--device%20AI-1b1840?style=for-the-badge&logo=ollama&logoColor=A78BFA" /></a>
 
 </div>
 
