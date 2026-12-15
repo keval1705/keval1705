@@ -74,6 +74,51 @@ Built from scratch on the JavaScript canvas — no engine. Live on game portals.
 
 <br/>
 
+## <img src="https://img.shields.io/badge/-%20-a78bfa?style=flat-square" height="18" /> 🎮 Play Notebook Fighters
+
+<div align="center">
+
+<a href="https://gamejolt.com/games/notebook-fighters/1123017"><img src="assets/notebook-fighters-cover.jpg" width="90%" alt="Notebook Fighters — the Big Eraser boss fight" /></a>
+
+</div>
+
+**Where to play** — free, in the browser, no download or sign-up:
+
+| Portal | Link | Build |
+|---|---|---|
+| Game Jolt | [gamejolt.com/games/notebook-fighters](https://gamejolt.com/games/notebook-fighters/1123017) | Latest (v4) |
+| GamePix | [gamepix.com/play/notebook-fighters](https://www.gamepix.com/play/notebook-fighters) | Live |
+| Newgrounds | [newgrounds.com/portal/view/1064417](https://www.newgrounds.com/portal/view/1064417) | Live |
+
+**How to start**
+
+1. Open any link above and press **Play**.
+2. Pick a mode: **Solo** (Ladder with bosses, Survival, Daily Exam, practice vs CPU), **Local** (2 players on one keyboard) or **Online**.
+3. For **Online**, make a room and send the room code to friends — up to 5 players, people or CPU.
+4. On a phone, on-screen touch controls appear (stick + Punch, Kick, Special).
+
+<details>
+<summary><b>Keyboard controls</b></summary>
+<br/>
+
+| Action | Player 1 | Player 2 |
+|---|---|---|
+| Walk | `A` / `D` | `←` / `→` |
+| Jump / flip | `W` (+ direction to flip) | `↑` |
+| Duck | `S` | `↓` |
+| Punch | `J` | `.` |
+| Kick | `K` | `/` |
+| Grab, then `J`/`K` to throw | `I` | `,` |
+| Block (hold) · + direction to roll | `L` | `;` |
+| Special | `U` | `'` |
+
+`P` leave the fight · `M` sound · `N` music · `1`–`4` reactions in online rooms.
+Keys can be remapped in Settings, and the **Moves** button in a fight lists every move.
+
+</details>
+
+<br/>
+
 ## <img src="https://img.shields.io/badge/-%20-a78bfa?style=flat-square" height="18" /> Tech stack
 
 <div align="center">
