@@ -14,20 +14,40 @@
 
 ## <img src="https://img.shields.io/badge/-%20-a78bfa?style=flat-square" height="18" /> About me
 
-```js
-const keval = {
-  role:       "Backend Engineer",
-  buildsWith: ["Node.js", "Express", "MongoDB", "Redis", "Bull queues"],
-  focus:      ["Multi-tenant SaaS", "Application security", "On-device AI"],
-  values:     ["Performance & DB efficiency", "Security by default", "Readable code"],
-  learning:   ["AI agents", "Secure system design"],
-};
-```
+I'm a **backend engineer** who builds multi-tenant SaaS systems, with a strong interest in **application security** and **AI that runs on your own machine**. I care about fast queries, safe defaults and code that is easy to read.
 
-- **Multi-tenant SaaS** — microservices, sockets, queues and crons, with one database per tenant.
-- **Security automation** — authorized pentesting workflows, log analysis, OWASP-focused code review.
-- **Privacy-first AI** — tools that run fully on the local machine, nothing leaves it.
-- **Games** — browser games built from scratch on the JavaScript canvas.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚙️ Backend at scale
+Microservices, sockets, Bull queues and crons on Node.js, with one MongoDB database per tenant.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔐 Security automation
+Authorized pentesting workflows, log analysis and OWASP-focused code review.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 Privacy-first AI
+Local LLM tools for developers and security work. Nothing leaves the machine.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎮 Games for fun
+Browser games built from scratch on the JavaScript canvas, live on game portals.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>📚 Currently learning: <b>AI agents</b> · <b>secure system design</b></sub></p>
 
 <br/>
 
@@ -37,36 +57,34 @@ const keval = {
 <tr>
 <td width="50%" valign="top">
 
-<h3>🛡️ <a href="https://github.com/keval1705/secassist">SecAssist</a></h3>
+### 🛡️ SecAssist
+*Offline AI assistant for authorized security testing*
 
-**Offline AI assistant for authorized security testing.**
+Runs security LLMs locally and drives your own Kali box over SSH. Every command waits for your approval.
 
-Runs security LLMs locally — no cloud, no API keys — and drives your own Kali box over SSH. Every command waits for your approval.
-
-- 11 modes: Pentest, Agent, OWASP Code Audit, CTF Tutor…
+- 11 modes — Pentest, Agent, OWASP Audit, CTF Tutor
 - Offline RAG over HackTricks + exploit-db
 - Scope guard and append-only audit log
 
-<img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=9FEAF9" />
-<img src="https://img.shields.io/badge/llama.cpp-161b22?style=flat-square" />
-<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+<img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=9FEAF9" /> <img src="https://img.shields.io/badge/llama.cpp-161b22?style=flat-square" /> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+
+<a href="https://github.com/keval1705/secassist"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-a78bfa?style=for-the-badge&labelColor=302b63" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>✏️ Notebook Fighters</h3>
+### ✏️ Notebook Fighters
+*A stickman fighting game drawn on notebook paper*
 
-**A stickman fighting game drawn on notebook paper.**
+Built from scratch on the JavaScript canvas, no engine. Free to play in the browser.
 
-Built from scratch on the JavaScript canvas — no engine. Live on game portals.
-
-- Bot AI, boss fights, online multiplayer
-- Classroom mode, Daily Exam, draw your own face
+- Bot AI, boss fights, online rooms for 5
+- Classroom mode, Daily Exam, draw your face
 - One build pipeline for every portal SDK
 
-<a href="https://gamejolt.com/games/notebook-fighters/1123017"><img src="https://img.shields.io/badge/Play-Game%20Jolt-302b63?style=flat-square&logo=gamejolt&logoColor=white" /></a>
-<a href="https://www.gamepix.com/play/notebook-fighters"><img src="https://img.shields.io/badge/Play-GamePix-302b63?style=flat-square" /></a>
-<a href="https://www.newgrounds.com/portal/view/1064417"><img src="https://img.shields.io/badge/Play-Newgrounds-302b63?style=flat-square&logo=newgrounds&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Canvas-161b22?style=flat-square&logo=html5&logoColor=E34F26" /> <img src="https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=white" />
+
+<a href="https://gamejolt.com/games/notebook-fighters/1123017"><img src="https://img.shields.io/badge/Play%20now-%E2%86%92-a78bfa?style=for-the-badge&labelColor=302b63" /></a>
 
 </td>
 </tr>
